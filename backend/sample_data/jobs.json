@@ -1,0 +1,79 @@
+[
+  {
+    "title": "Senior Python Backend Engineer",
+    "company": "DataStream Technologies",
+    "location": "Remote",
+    "description": "We are seeking a Senior Python Backend Engineer to scale our distributed streaming pipelines and API services. You will design robust REST and GraphQL APIs using FastAPI and SQLAlchemy, optimize PostgreSQL queries, and integrate with Kafka and Redis. Experience with Docker, Kubernetes, and AWS cloud infrastructure is required. Strong testing and microservices design principles are a plus.",
+    "salary_range": "$120,000 - $160,000",
+    "experience_level": "Senior",
+    "employment_type": "Full-time",
+    "url": "https://example.com/jobs/senior-python-backend-datastream",
+    "skills": ["Python", "FastAPI", "SQLAlchemy", "PostgreSQL", "Docker", "AWS", "Redis", "Kafka", "REST API"]
+  },
+  {
+    "title": "AI / Machine Learning Engineer",
+    "company": "NeuralNova Labs",
+    "location": "Remote",
+    "description": "NeuralNova is hiring an AI/ML Engineer to build LLM applications, embedding search indexes, and custom NLP models. You will implement transformer pipelines with PyTorch and HuggingFace, fine-tune models, and deploy scalable FastAPI inference microservices. Experience with vector databases, LangChain, and Python is required.",
+    "salary_range": "$135,000 - $175,000",
+    "experience_level": "Mid-Senior",
+    "employment_type": "Full-time",
+    "url": "https://example.com/jobs/ai-ml-engineer-neuralnova",
+    "skills": ["Python", "Machine Learning", "NLP", "PyTorch", "Transformers", "FastAPI", "Docker", "Vector DB"]
+  },
+  {
+    "title": "Full Stack Engineer (React + Python)",
+    "company": "CloudPeak Solutions",
+    "location": "San Francisco, CA (Remote Friendly)",
+    "description": "Join our fast-paced product engineering team! We need a versatile Full Stack Developer proficient in React, TypeScript, and modern Python backends (FastAPI or Django). You will craft beautiful user interfaces with Tailwind CSS and build scalable server endpoints with relational databases.",
+    "salary_range": "$110,000 - $145,000",
+    "experience_level": "Mid",
+    "employment_type": "Full-time",
+    "url": "https://example.com/jobs/full-stack-engineer-cloudpeak",
+    "skills": ["React", "TypeScript", "Python", "Tailwind", "FastAPI", "PostgreSQL", "Git"]
+  },
+  {
+    "title": "DevOps & Cloud Infrastructure Specialist",
+    "company": "InfraScale Systems",
+    "location": "Remote",
+    "description": "Seeking an experienced DevOps Engineer to automate our AWS environments using Terraform, manage Kubernetes clusters, and establish CI/CD workflows using GitHub Actions. You will monitor observability via Prometheus and Grafana, maintain secure Linux servers, and write Python/Bash automation scripts.",
+    "salary_range": "$125,000 - $155,000",
+    "experience_level": "Senior",
+    "employment_type": "Full-time",
+    "url": "https://example.com/jobs/devops-cloud-infrascale",
+    "skills": ["AWS", "Kubernetes", "Docker", "Terraform", "CI/CD", "Linux", "Python", "Prometheus"]
+  },
+  {
+    "title": "Junior Python Developer",
+    "company": "NextGen Analytics",
+    "location": "New York, NY (Hybrid / Remote)",
+    "description": "Great opportunity for an ambitious junior developer with solid Python foundations. You will assist in writing automated web scrapers, data cleaning scripts with Pandas, and maintaining internal REST endpoints. Mentorship provided by senior developers.",
+    "salary_range": "$75,000 - $95,000",
+    "experience_level": "Junior",
+    "employment_type": "Full-time",
+    "url": "https://example.com/jobs/junior-python-developer-nextgen",
+    "skills": ["Python", "Pandas", "SQL", "Git", "REST API", "FastAPI"]
+  },
+  {
+    "title": "Data Engineer (Pipelines & Warehousing)",
+    "company": "OmniData Global",
+    "location": "Remote",
+    "description": "Build high-throughput ETL data pipelines and manage analytical schemas in PostgreSQL and Snowflake. Requires strong Python, SQL, Airflow, and distributed processing knowledge.",
+    "salary_range": "$120,000 - $150,000",
+    "experience_level": "Mid-Senior",
+    "employment_type": "Full-time",
+    "url": "https://example.com/jobs/data-engineer-omnidata",
+    "skills": ["Python", "SQL", "PostgreSQL", "Kafka", "Docker", "ETL", "Airflow"]
+  },
+  {
+    "title": "Frontend React / TypeScript Architect",
+    "company": "VividCraft Media",
+    "location": "Remote",
+    "description": "Architect modern frontend web apps in React 18, TypeScript, and Tailwind CSS. Focus on responsive design, performance optimization, and integrating REST and WebSocket APIs.",
+    "salary_range": "$130,000 - $160,000",
+    "experience_level": "Lead",
+    "employment_type": "Full-time",
+    "url": "https://example.com/jobs/frontend-react-typescript-vividcraft",
+    "skills": ["React", "TypeScript", "Tailwind", "JavaScript", "HTML", "CSS", "REST API"]
+  }
+]
